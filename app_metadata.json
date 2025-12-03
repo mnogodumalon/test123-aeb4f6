@@ -1,0 +1,242 @@
+{
+  "appgroup_id": "68ee4007ccc9a20dbe0e5963",
+  "appgroup_name": "Yoga Kurs Management",
+  "apps": {
+    "kursleiter_verwaltung": {
+      "app_id": "68ee3fe5cfa3be021a1a8865",
+      "name": "Kursleiter-Verwaltung",
+      "controls": {
+        "vorname": {
+          "identifier": "vorname",
+          "label": "Vorname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "nachname": {
+          "identifier": "nachname",
+          "label": "Nachname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "email": {
+          "identifier": "email",
+          "label": "E-Mail",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email"
+        },
+        "telefon": {
+          "identifier": "telefon",
+          "label": "Telefon",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel"
+        },
+        "zertifizierungen": {
+          "identifier": "zertifizierungen",
+          "label": "Zertifizierungen",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "spezialisierungen": {
+          "identifier": "spezialisierungen",
+          "label": "Spezialisierungen",
+          "type": "multiplelookup",
+          "subtype": "checkbox",
+          "fulltype": "multiplelookup/checkbox",
+          "lookup_data": {
+            "hatha": "Hatha Yoga",
+            "vinyasa": "Vinyasa Yoga",
+            "yin": "Yin Yoga",
+            "ashtanga": "Ashtanga Yoga",
+            "kundalini": "Kundalini Yoga",
+            "restorative": "Restorative Yoga",
+            "power": "Power Yoga",
+            "prenatal": "Prenatal Yoga"
+          }
+        },
+        "biografie": {
+          "identifier": "biografie",
+          "label": "Biografie",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        }
+      }
+    },
+    "kurs_verwaltung": {
+      "app_id": "68ee3feb24ffd4a95d548235",
+      "name": "Kurs-Verwaltung",
+      "controls": {
+        "kursname": {
+          "identifier": "kursname",
+          "label": "Kursname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "beschreibung": {
+          "identifier": "beschreibung",
+          "label": "Beschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "yoga_stil": {
+          "identifier": "yoga_stil",
+          "label": "Yoga-Stil",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "hatha": "Hatha Yoga",
+            "vinyasa": "Vinyasa Yoga",
+            "yin": "Yin Yoga",
+            "ashtanga": "Ashtanga Yoga",
+            "kundalini": "Kundalini Yoga",
+            "restorative": "Restorative Yoga",
+            "power": "Power Yoga",
+            "prenatal": "Prenatal Yoga"
+          }
+        },
+        "kurslevel": {
+          "identifier": "kurslevel",
+          "label": "Kurslevel",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "anfaenger": "Anf\u00e4nger",
+            "mittelstufe": "Mittelstufe",
+            "fortgeschritten": "Fortgeschritten",
+            "alle_level": "Alle Level"
+          }
+        },
+        "datum_uhrzeit": {
+          "identifier": "datum_uhrzeit",
+          "label": "Datum und Uhrzeit",
+          "type": "date",
+          "subtype": "datetimeminute",
+          "fulltype": "date/datetimeminute"
+        },
+        "dauer": {
+          "identifier": "dauer",
+          "label": "Dauer (in Minuten)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "ort_raum": {
+          "identifier": "ort_raum",
+          "label": "Ort/Raum",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "max_teilnehmer": {
+          "identifier": "max_teilnehmer",
+          "label": "Maximale Teilnehmerzahl",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "preis": {
+          "identifier": "preis",
+          "label": "Preis (in Euro)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "kursleiter": {
+          "identifier": "kursleiter",
+          "label": "Kursleiter",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/68ee3fe5cfa3be021a1a8865"
+        }
+      }
+    },
+    "teilnehmer_anmeldung": {
+      "app_id": "68ee3fec8c8e87bbf2cad11c",
+      "name": "Teilnehmer-Anmeldung",
+      "controls": {
+        "vorname": {
+          "identifier": "vorname",
+          "label": "Vorname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "nachname": {
+          "identifier": "nachname",
+          "label": "Nachname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "email": {
+          "identifier": "email",
+          "label": "E-Mail",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email"
+        },
+        "telefon": {
+          "identifier": "telefon",
+          "label": "Telefon",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel"
+        },
+        "kurs": {
+          "identifier": "kurs",
+          "label": "Kurs",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/68ee3feb24ffd4a95d548235"
+        },
+        "gesundheitshinweise": {
+          "identifier": "gesundheitshinweise",
+          "label": "Besondere Anforderungen/Gesundheitshinweise",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "anmeldedatum": {
+          "identifier": "anmeldedatum",
+          "label": "Anmeldedatum",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date"
+        },
+        "zahlungsstatus": {
+          "identifier": "zahlungsstatus",
+          "label": "Zahlungsstatus",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "offen": "Offen",
+            "bezahlt": "Bezahlt",
+            "storniert": "Storniert"
+          }
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "Kursleiter-Verwaltung",
+      "Kurs-Verwaltung",
+      "Teilnehmer-Anmeldung"
+    ]
+  }
+}
